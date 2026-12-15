@@ -1,0 +1,9 @@
+Package: com.clearbanner.springboard
+Name: ClearBanner
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Tap the lock screen torch/camera button to clear all notification banners. iOS 15.0-17.3.1, roothide.
+Maintainer: Independent Developer
+Author: Independent Developer
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.7100)
