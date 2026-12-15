@@ -108,5 +108,5 @@ static void CBClearAll(void) {
 %end
 
 %ctor {
-    CBLog(@"loaded — target SpringBoard, scheme roothide, min iOS 15.0");
+    CBLog(@"一键清屏 loaded — target SpringBoard, scheme roothide, min iOS 15.0");
 }
